@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://jintang-shenmo-baoying.github.io/jintang-shenmo-baoying/sitemap.xml
